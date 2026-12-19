@@ -27,18 +27,26 @@ I enjoy solving problems, developing web applications, working with backend tech
 </p>
 
 ### Databases & Data Science
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,numpy,pandas,sklearn" />
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="50" />
 </p>
 
 ### AI & Machine Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,huggingface" />
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=pytorch" height="50" />
+  <img src="https://cdn.simpleicons.org/huggingface" height="50" />
 </p>
 
 ### Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,googlecolab" />
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" height="50" />
+  <img src="https://cdn.simpleicons.org/googlecolab/F9AB00" height="50" />
 </p>
 
 ---
