@@ -1,20 +1,160 @@
-<h1 align="center">Hi 👋, I'm Udaya Lakshmi Zagabathini</h1>
-<h3 align="center">My name is Udaya Lakshmi, and I am currently pursuing my B.Tech in Computer Science and Engineering at SRM University, Andhra Pradesh, with a CGPA of 8.35. I have strong technical skills in Python, C++, JavaScript, Node.js, Express.js, MongoDB, SQL, and REST APIs, along with hands-on experience in full-stack web development and AI/ML-based applications. I am passionate about building scalable software solutions, applying AI to solve real-world problems, and continuously enhancing my technical expertise.</h3>
+# Hi, I'm Udaya Lakshmi Zagabathuni 👋
 
-- 🔭 I’m currently working on **Credit Card Fraud Detection System**
+### Final-Year Computer Science Student | Aspiring Software Developer | Full-Stack & AI/ML Enthusiast
 
-- 🌱 I’m currently learning **React Js, DSA**
+I'm a final-year B.Tech Computer Science and Engineering student at **SRM University, Andhra Pradesh**, interested in building practical software applications and exploring the potential of Artificial Intelligence and Machine Learning.
 
-- 📫 How to reach me **zudayalakshmi7@gmail.com**
+I enjoy solving problems, developing web applications, working with backend technologies, and experimenting with AI-powered solutions.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/udaya-lakshmi-zagabathuni-24b6bb2b2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="udaya-lakshmi-zagabathuni-24b6bb2b2" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/flair_sand_87" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="flair_sand_87" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/ap23110011513" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="ap23110011513" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/u1611" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="u1611" height="30" width="40" /></a>
-</p>
+- 🎓 B.Tech Computer Science and Engineering — SRM University, AP
+- 💻 Interested in Software Engineering, Full-Stack Development, Backend Development, and AI/ML.
+- 🌱 Currently strengthening my skills in Data Structures & Algorithms, React, and Machine Learning.
+- 🤝 Open to entry-level opportunities, internships, and collaborative projects.
+- 📫 Email: [Your Email Address]
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+---
 
+## 🛠️ Technical Skills
+
+**Languages**
+
+
+
+
+\
+
+
+**Frontend & Backend Development**
+
+
+
+
+
+\
+
+
+**Databases & Data Science**
+
+
+
+
+\
+
+
+**AI & Machine Learning**
+
+
+
+\
+
+
+**Tools**
+
+
+
+\
+
+
+---
+
+## 🚀 Featured Projects
+
+### 1. ReliefNet — Disaster Relief Coordination Platform
+
+**Technologies:** HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, JWT
+
+A web-based platform designed to facilitate coordination between people seeking disaster assistance and volunteers or organizations providing support.
+
+- Developed backend functionality using Node.js and Express.js.
+- Used MongoDB for data storage.
+- Implemented JWT-based authentication.
+- Incorporated role-based access for different user types.
+
+🔗 [View Project](https://github.com/udayalakshmiz/reliefNet)
+
+### 2. Heart Disease Prediction System
+
+**Technologies:** Python, React, Flask, Scikit-learn, Random Forest, Pandas, NumPy
+
+A machine learning-based application that predicts the likelihood of heart disease using clinical parameters.
+
+- Developed a classification model using Random Forest.
+- Worked with a dataset containing 918 records.
+- Applied data preprocessing techniques.
+- Built a Flask REST API to serve model predictions.
+- Integrated the backend with a React frontend.
+
+🔗 [View Project](https://github.com/udayalakshmiz/Heart_disease_prediction_project)
+
+### 3. House Bidding Application
+
+**Technologies:** React, Vite, Spring Boot, MySQL, WebSocket
+
+A web application for facilitating online house bidding between buyers and sellers.
+
+- Explored full-stack application development.
+- Worked with frontend and backend integration.
+- Used real-time communication concepts for auction updates.
+- Explored role-based application functionality.
+
+🔗 [View Project](https://github.com/udayalakshmiz/house_bidding_application)
+
+### 4. Campus Hub — Student Platform
+
+**Technologies:** Web Development, Generative AI, Sarvam AI API, RAG
+
+A student-focused platform designed to simplify access to campus-related information and services.
+
+- Worked on developing a platform around student requirements.
+- Integrated a Sarvam AI-powered chatbot.
+- Explored Retrieval-Augmented Generation (RAG) for providing contextual responses.
+
+🔗 [View Project](https://github.com/udayalakshmiz/campusHub)
+
+### 5. SafetyEye AI — Computer Vision Project
+
+**Technologies:** Python, YOLOv8, Computer Vision
+
+An AI-based computer vision project focused on safety-related visual detection.
+
+- Explored object detection using YOLOv8.
+- Worked with computer vision concepts and model-based detection.
+- Applied deep learning techniques to a practical problem.
+
+🔗 [View Project](https://github.com/udayalakshmiz/SafetyEye_AI_Project)
+
+---
+
+## 💼 Internship & Training
+
+### Edunet Foundation — Full Stack Web Development Internship
+
+- Gained practical exposure to full-stack web development.
+- Worked on the ReliefNet disaster relief coordination platform.
+- Applied frontend, backend, database, and authentication concepts.
+
+---
+
+## 🏅 Certification
+
+- Oracle Certified Java SE 17 Developer
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=udayalakshmiz&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=udayalakshmiz\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=udayalakshmiz&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=udayalakshmiz\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always eager to learn, collaborate, and build meaningful projects. Feel free to explore my repositories and connect with me!
+
+- 💻 [GitHub](https://github.com/udayalakshmiz)
+- 📧 Email: [zudayalakshmi7@gamil.com]
+- 💼 LinkedIn: [https://www.linkedin.com/in/udaya-lakshmi-zagabathuni-24b6bb2b2]
+
+---
+
+⭐ *Thanks for visiting my profile!*
